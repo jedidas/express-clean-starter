@@ -1,0 +1,41 @@
+@use "sass:color";
+@use "variables" as *;
+
+.btn {
+	display: inline-block;
+	padding: 8px 16px;
+	border-radius: $radius;
+	border: 1px solid transparent;
+	font-size: 0.9375rem;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+
+	&--primary {
+		background: $color-primary;
+		color: #fff;
+
+		&:hover {
+			background: $color-primary-dark;
+		}
+	}
+
+	&--ghost {
+		background: transparent;
+		border-color: $color-border;
+		color: $color-text;
+
+		&:hover {
+			border-color: $color-muted;
+		}
+	}
+
+	&--danger {
+		background: $color-error-bg;
+		color: $color-error;
+
+		&:hover {
+			background: color.scale($color-error-bg, $lightness: -5%);
+		}
+	}
+}

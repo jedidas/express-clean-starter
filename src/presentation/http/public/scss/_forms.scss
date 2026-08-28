@@ -1,0 +1,40 @@
+@use "variables" as *;
+
+.form {
+	background: $color-surface;
+	border: 1px solid $color-border;
+	border-radius: $radius;
+	padding: $spacing * 1.5;
+	max-width: 480px;
+}
+
+.form__group {
+	margin-bottom: $spacing;
+
+	label {
+		display: block;
+		margin-bottom: 6px;
+		font-weight: 600;
+		font-size: 0.875rem;
+	}
+
+	input,
+	textarea {
+		width: 100%;
+		padding: 10px 12px;
+		border: 1px solid $color-border;
+		border-radius: $radius;
+		font-family: inherit;
+		font-size: 0.9375rem;
+
+		&:focus {
+			outline: none;
+			border-color: $color-primary;
+		}
+	}
+}
+
+.form__actions {
+	display: flex;
+	gap: 12px;
+}

@@ -1,0 +1,23 @@
+@use "variables" as *;
+
+.alert {
+	padding: 12px $spacing;
+	border-radius: $radius;
+	margin-bottom: 12px;
+	font-size: 0.9375rem;
+
+	&--success {
+		background: $color-success-bg;
+		color: $color-success;
+	}
+
+	&--error {
+		background: $color-error-bg;
+		color: $color-error;
+	}
+
+	&--warning {
+		background: $color-warning-bg;
+		color: $color-warning;
+	}
+}

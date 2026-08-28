@@ -1,0 +1,5 @@
+<% ['success', 'error', 'warning'].forEach(function (type) { %>
+  <% (locals[type] || []).forEach(function (message) { %>
+    <div class="alert alert--<%= type %>" role="alert"><%= message %></div>
+  <% }); %>
+<% }); %>

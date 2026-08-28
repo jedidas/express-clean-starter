@@ -1,0 +1,50 @@
+@use "variables" as *;
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	background: $color-surface;
+	border: 1px solid $color-border;
+	border-radius: $radius;
+	overflow: hidden;
+
+	th,
+	td {
+		text-align: left;
+		padding: 12px $spacing;
+		border-bottom: 1px solid $color-border;
+	}
+
+	th {
+		font-size: 0.8125rem;
+		text-transform: uppercase;
+		letter-spacing: 0.03em;
+		color: $color-muted;
+	}
+
+	tbody tr:last-child td {
+		border-bottom: none;
+	}
+}
+
+.table__actions {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+
+	a {
+		color: #3e1cb9;
+		font-size: 0.8125rem;
+		font-weight: 600;
+	}
+
+	form {
+		margin: 0;
+	}
+
+	.btn {
+		padding: 4px 10px;
+		font-size: 0.8125rem;
+	}
+}

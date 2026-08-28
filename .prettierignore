@@ -1,0 +1,5 @@
+dist
+node_modules
+src/presentation/http/public/css
+src/generated
+pnpm-lock.yaml

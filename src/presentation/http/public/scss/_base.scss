@@ -1,0 +1,78 @@
+@use "variables" as *;
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: $font-stack;
+	background: $color-bg;
+	color: $color-text;
+	line-height: 1.5;
+}
+
+.container {
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 0 $spacing;
+}
+
+.topbar {
+	background: $color-surface;
+	border-bottom: 1px solid $color-border;
+}
+
+.topbar__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: $spacing;
+	padding-bottom: $spacing;
+}
+
+.topbar__brand {
+	font-weight: 700;
+	color: $color-text;
+	text-decoration: none;
+}
+
+.topbar__nav a {
+	margin-left: $spacing;
+	color: $color-muted;
+	text-decoration: none;
+
+	&:hover {
+		color: $color-primary;
+	}
+}
+
+.page-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: $spacing * 2 0 $spacing;
+}
+
+.empty-state {
+	color: $color-muted;
+	padding: $spacing * 2 0;
+}
+
+.error-page {
+	text-align: center;
+	padding: $spacing * 4 0;
+
+	h1 {
+		font-size: 3rem;
+		margin-bottom: 0;
+	}
+}
+
+.footer {
+	margin-top: $spacing * 3;
+	padding: $spacing 0 $spacing * 2;
+	color: $color-muted;
+	font-size: 0.875rem;
+	text-align: center;
+}

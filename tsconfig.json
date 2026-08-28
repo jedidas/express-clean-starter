@@ -1,0 +1,27 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"module": "NodeNext",
+		"moduleResolution": "NodeNext",
+		"strict": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"resolveJsonModule": true,
+		"types": ["node"],
+		"lib": ["ES2023"],
+		"paths": {
+			"@application/*": ["./src/application/*"],
+			"@controllers/*": ["./src/presentation/http/controllers/*"],
+			"@domain/*": ["./src/domain/*"],
+			"@generated/*": ["./src/generated/*"],
+			"@infrastructure/*": ["./src/infrastructure/*"],
+			"@middlewares/*": ["./src/presentation/http/middlewares/*"],
+			"@presentation/*": ["./src/presentation/*"],
+			"@shared/*": ["./src/shared/*"]
+		},
+		"outDir": "./dist",
+		"rootDir": "./"
+	},
+	"include": ["src", "prisma", "prisma.config.ts"],
+	"exclude": ["node_modules"]
+}
